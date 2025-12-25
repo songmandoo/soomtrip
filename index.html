@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>숨트립</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/mobile.css" media="screen and (max-width: 430px)"/>
+  </head>
+
+  <body>
+    <div id="wrap">
+      <header>
+        <div class="inner_box">
+          <h1 class="logo">
+            <a href="">SOOMTRIP</a>
+          </h1>
+
+          <nav class="gnb_area">
+            <button type="button" class="btnClose" aria-label="메뉴 닫기">
+              ✕
+            </button>
+            <ul class="gnb">
+              <li><a href="">STORY</a></li>
+              <li><a href="">GUIDE</a></li>
+              <li><a href="">SPOT</a></li>
+              <li><a href="">THEME</a></li>
+              <li><a href="">EVENT</a></li>
+            </ul>
+          </nav>
+
+          <div class="util_nav">
+            <a href="">My Page</a>
+            <a href="">Login</a>
+          </div>
+          <a href="#" class="btnMobile" aria-label="메뉴 열기">
+            <span></span><span></span><span></span>
+          </a>
+        </div>
+        <div class="menuOverlay"></div>
+      </header>
+
+      <!-- swiper -->
+      <section id="mainVisual">
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide bg01">
+              <div class="titleArea">
+                <p class="mainTitle">JAPAN</p>
+                <p class="mainText">
+                  Welcome to Japan — where tradition meets the future. <br />
+                  Unforgettable experiences await you here
+                </p>
+              </div>
+            </div>
+            <div class="swiper-slide bg02">
+              <div class="titleArea">
+                <p class="mainTitle">JAPAN</p>
+                <p class="mainText">
+                  Welcome to Japan — where tradition meets the future. <br />
+                  Unforgettable experiences await you here
+                </p>
+              </div>
+            </div>
+            <div class="swiper-slide bg03">
+              <div class="titleArea">
+                <p class="mainTitle">JAPAN</p>
+                <p class="mainText">
+                  Welcome to Japan — where tradition meets the future. <br />
+                  Unforgettable experiences await you here
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </section>
+
+      <section id="themaArea">
+        <div class="inner_bax">
+          <h2>Area Guide</h2>
+          <ul class="cardSection">
+            <li class="cardItem">
+              <figure>
+                <img src="img/img_citt01.png" alt="" />
+              </figure>
+              <div class="cardText">
+                <p class="cardTitle">Tokyo</p>
+                <p class="tag">
+                  <a href="">#Tokyo_Tower</a>
+                  <a href="">#Shibuya_Sky</a>
+                </p>
+                <p class="text">
+                  Tokyo is a city that never sleeps, <br />
+                  where the future blends with rich tradition A journey full of
+                  excitement <br />
+                  and discovery awaits you.
+                </p>
+              </div>
+            </li>
+            <li class="cardItem">
+              <figure>
+                <img src="img/img_city02.png" alt="" />
+              </figure>
+              <div class="cardText">
+                <p class="cardTitle">Osaka</p>
+                <p class="tag">
+                  <a href="">#Universal_Studios</a>
+                  <a href="">#Osaka_Castle</a>
+                </p>
+                <p class="text">
+                  Osaka is the city of food and laughter, <br />
+                  full of warmth and humor. <br />
+                  Its energetic charm will draw you in.
+                </p>
+              </div>
+            </li>
+            <li class="cardItem">
+              <figure>
+                <img src="img/img_city03.png" alt="" />
+              </figure>
+              <div class="cardText">
+                <p class="cardTitle">Fukuoka</p>
+                <p class="tag">
+                  <a href="">#CanalCity_Hakata</a>
+                  <a href="">#Momochi_Seaside_Park</a>
+                </p>
+                <p class="text">
+                  Fukuoka is a perfect harmony of nature and city life, a
+                  paradise for food lovers. <br />
+                  Warm people and rich culture will welcome you.
+                </p>
+              </div>
+            </li>
+            <li class="cardItem">
+              <figure>
+                <img src="img/img_city04.png" alt="" />
+              </figure>
+              <div class="cardText">
+                <p class="cardTitle">Sapporo</p>
+                <p class="tag">
+                  <a href="">#Susukino_Street</a>
+                  <a href="">#Sapporo_Beer_Museum</a>
+                </p>
+                <p class="text">
+                  Winter in Sapporo offers a magical snowy landscape and the
+                  enchanting <br />
+                  Snow Festival. Crisp air, hot springs, <br />
+                  and delicious food warm both heart <br />
+                  and body.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 시즌부분 -->
+      <section id="seasonArea">
+        <h2>Recommended Season</h2>
+        <div class="inner_box">
+          <div class="babo">
+            <div class="season">
+              <p class="seasonTitle">
+                spring with cherry blossoms in full bloom
+              </p>
+              <p class="seasonText">
+                Experience Japan at its most beautiful — where cherry blossoms
+                paint the spring sky.
+              </p>
+            </div>
+            <figure>
+              <img src="img/img_season_bg.png" alt="" />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="lastArea">
+        <div class="inner_box">
+          <h2>Theme</h2>
+          <ul class="lastSection">
+            <li class="lastItem">
+              <figure>
+                <img src="img/img_theme01.png" alt="" />
+              </figure>
+              <div class="lastText">
+                <p class="lastTitle">Sightseeing</p>
+                <p class="text">
+                  A trip to a tourist attraction in a particular area or around
+                  a landmark
+                </p>
+              </div>
+            </li>
+            <li class="lastItem">
+              <figure>
+                <img src="img/img_theme02.png" alt="" />
+              </figure>
+              <div class="lastText">
+                <p class="lastTitle">Shopping</p>
+                <p class="text">
+                  Shopping-oriented travel using the same brand but at a lower
+                  price than Korea
+                </p>
+              </div>
+            </li>
+            <li class="lastItem">
+              <figure>
+                <img src="img/img_theme03.png" alt="" />
+              </figure>
+              <div class="lastText">
+                <p class="lastTitle">Famous restaurant</p>
+                <p class="text">
+                  a meal-oriented trip centered on delicious Japanese local food
+                </p>
+              </div>
+            </li>
+            <li class="lastItem">
+              <figure>
+                <img src="img/img_theme04.png" alt="" />
+              </figure>
+              <div class="lastText">
+                <p class="lastTitle">Animation</p>
+                <p class="text">
+                  a trip to a Japanese animation lover. <br />
+                  character store or character exhibition
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <footer>
+        <div class="inner_box">
+          <p class="f_logo">SOOMTRIP</p>
+          <p class="copy">&copy; 2025 SOOMTRIP. All rights reserved.</p>
+        </div>
+      </footer>
+    </div>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Initialize Swiper -->
+
+    <script>
+      const swiper = new Swiper(".mySwiper", {
+        loop: true, // 무한 반복
+        speed: 1000, // 넘어가는 애니메이션 속도 (ms)
+        autoplay: {
+          delay: 4000, // 4초마다 자동 이동
+          disableOnInteraction: false, // 클릭/드래그 후에도 자동 재생 유지
+        },
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+      });
+    </script>
+
+    <script>
+      const header = document.querySelector("header");
+
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 50) {
+          header.classList.add("scrolled");
+        } else {
+          header.classList.remove("scrolled");
+        }
+      });
+    </script>
+
+    <script>
+      const btnMobile = document.querySelector(".btnMobile");
+      const btnClose = document.querySelector(".btnClose");
+
+      btnMobile?.addEventListener("click", (e) => {
+        e.preventDefault();
+        document.querySelector("header")?.classList.add("menu-open");
+      });
+
+      btnClose?.addEventListener("click", () => {
+        document.querySelector("header")?.classList.remove("menu-open");
+      });
+
+      const overlay = document.querySelector(".menuOverlay");
+      overlay?.addEventListener("click", () => {
+        headerEl.classList.remove("menu-open");
+      });
+      btnMobile?.addEventListener("click", (e) => {
+        e.preventDefault();
+        headerEl.classList.add("menu-open");
+        document.body.style.overflow = "hidden";
+      });
+
+      btnClose?.addEventListener("click", () => {
+        headerEl.classList.remove("menu-open");
+        document.body.style.overflow = "";
+      });
+    </script>
+  </body>
+</html>

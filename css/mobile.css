@@ -1,0 +1,233 @@
+@charset "utf-8";
+
+#wrap {
+  min-width: 0 !important;
+  width: 100% !important;
+}
+.inner_box {
+  max-width: 100% !important;
+  padding: 0 20px !important;
+}
+
+body {
+  overflow-x: hidden !important;
+}
+
+header {
+  height: 48px !important;
+}
+
+/* 모바일 버튼 표시 */
+.btnMobile,
+.btnClose {
+  display: block !important;
+}
+.logo a {
+  font-size: 21px !important;
+  line-height: 48px !important;
+}
+.btnMobile {
+  display: flex !important;
+  width: 32px !important;
+  height: 22px !important;
+  flex-direction: column;
+  justify-content: space-between;
+  z-index: 10001;
+}
+.btnMobile span {
+  display: block;
+  height: 2px;
+  background: #fff;
+  border-radius: 2px;
+}
+
+.gnb_area {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 72% !important;        
+  max-width: 300px !important;  
+  height: 100vh;
+  background: rgba(255, 255, 255, 0.82) !important; 
+  backdrop-filter: blur(14px) !important;
+  border-left: 1px solid rgba(255, 255, 255, 0.5);
+  padding: 72px 22px 22px;
+  transition: right 0.35s ease;
+  z-index: 9999;
+}
+header.menu-open .gnb_area {
+  right: 0;
+}
+
+
+.btnClose {
+  display: block !important;
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  font-size: 26px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  z-index: 10002;
+}
+
+.menuOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+  z-index: 9998;
+}
+header.menu-open .menuOverlay {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+header.menu-open {
+  height: 0 !important;
+}
+
+header.menu-open .inner_box {
+  height: 0 !important;
+  overflow: hidden !important;
+}
+header.menu-open .btnMobile {
+  display: none !important;
+}
+.gnb {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 14px !important;
+}
+.gnb li {
+  width: 100%;
+}
+.gnb a {
+  display: block !important;
+  width: 100%;
+  padding: 12px 0;
+  font-size: 18px !important;
+  line-height: 1.2 !important;
+  color: rgba(0, 0, 0, 0.85) !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+.gnb a:active {
+  opacity: 0.6;
+}
+
+.util_nav {
+  display: none !important;
+}
+
+#mainVisual {
+  min-height: 600px !important;
+}
+#mainVisual .titleArea {
+  padding-top: 130px;
+  transform: translateY(-95px);  
+}
+.mainTitle {
+  font-size: 56px !important;
+  margin-bottom: 18px !important;
+}
+.mainText {
+  font-size: 16px !important;
+  line-height: 1.5 !important;
+  padding: 0 10px;
+}
+.swiper-button-next,
+.swiper-button-prev {
+  display: none !important;
+}
+
+#themaArea {
+  padding: 80px 20px !important;
+}
+#lastArea {
+  padding: 80px 0 !important;
+}
+.cardSection,
+.lastSection {
+  display: grid !important;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px !important;
+}
+
+@media (max-width: 360px) {
+  .cardSection,
+  .lastSection {
+    grid-template-columns: 1fr;
+  }
+}
+
+.cardItem figure,
+.lastItem figure {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+.cardItem,
+.lastItem {
+  height: 100%;
+}
+.cardText {
+  padding: 16px 14px 18px !important;
+}
+.cardTitle {
+  font-size: 16px !important;
+}
+.cardText .tag a {
+  font-size: 12px !important;
+}
+.cardText .text {
+  font-size: 13px !important;
+  line-height: 1.45 !important;
+}
+.lastText {
+  padding: 16px 14px !important;
+}
+.lastTitle {
+  font-size: 16px !important;
+}
+.lastText .text {
+  font-size: 13px !important;
+  line-height: 1.45 !important;
+}
+
+.cardText .text,
+.lastText .text {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+#seasonArea {
+  padding: 40px 24px !important;
+}
+#seasonArea h2 {
+  padding-left: 0 !important;
+  margin-bottom: 28px !important;
+}
+.season {
+  max-width: 100% !important;
+  transform: none !important;
+  margin-bottom: 14px !important;
+}
+#seasonArea figure {
+  width: 100% !important;
+  height: auto !important;
+}
+#seasonArea figure img {
+  width: 100% !important;
+  height: auto !important;
+}
+
+footer .inner_box {
+  flex-direction: column !important;
+  gap: 10px;
+  padding: 24px 0 !important;
+}

@@ -1,0 +1,284 @@
+@charset "utf-8";
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Gowun+Batang&family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&display=swap');
+* {box-sizing: border-box;}
+body {
+    height: 3000px;
+    color: rgba(0,0,0,0.75);
+}
+
+/* 공통 요소 */
+section + section {
+    padding: 120px 0 60px;
+}
+.inner_box {
+    position: relative;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+#themaArea,
+#lastArea {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+h2 {
+    font-size: 44px;
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 20px;
+}
+h2 + p {
+    font-size: 20px;
+    font-weight: 500;
+    color: #916960;
+    margin-bottom: 64px;
+} 
+/* 다름 */
+.text {
+    line-height: 1.5;
+    margin-bottom: 40px;
+}
+.cardSection {
+    display: flex;
+    gap: 30px;
+}
+.cardItem {
+   flex: 1;
+   min-width: 0;
+}
+.cardItem:hover {
+    box-shadow: rgba(17, 17, 26, 0.1) 0px 4px 16px, rgba(17, 17, 26, 0.05) 0px 8px 32px;
+}
+.cardItem .cardText {
+    padding: 35px 25px;
+    /* font-family: "DM Serif Text", serif; */
+}
+.cardItem .cardText .cardTitle {
+    font-size: 22px;
+    font-weight: 500;
+    color: #000;
+    margin-bottom: 10px;
+}
+.cardItem .cardText .tag {margin-bottom: 20px;}
+.cardItem .cardText .tag > a {
+    font-size: 15px;
+    color: #916960;
+    margin: 0 6px;
+}
+.cardItem .cardText .text {margin-bottom: 25px;}
+
+/* swiper */
+.swiper {
+    width: 100%;
+    height: 100%;
+}
+.swiper-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: flex-start;
+    background: no-repeat center/cover;
+}
+.swiper-slide.bg01 {background-image: url(../img/main_bg01.png);}
+.swiper-slide.bg02 {background-image: url(../img/main_bg02.jpg);}
+.swiper-slide.bg03 {background-image: url(../img/main_bg03.jpg);}
+.root {
+    --swiper-theme-color: #fff;
+}
+
+/* header */
+header {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100px;
+    z-index: 10;
+}
+header .inner_box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header .logo > a {
+    font-family: "DM Serif Text", serif;
+    font-size: 34px;
+    font-weight: 600;
+    color: #fa3a3a;
+    text-transform: uppercase;
+}
+header .gnb_area {
+    width: 52%;
+}
+header .gnb {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+header .gnb > li {
+    position: relative;
+    flex: 1;
+}
+header .gnb a {
+    position: relative;
+    display: block;
+    font-size: 18px;
+    font-weight: 600;
+    color: #fa3a3a;
+    line-height: 100px;
+    text-align: center;
+}
+header .gnb li::before {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    height: 0;
+    background: #ffaeff;
+    content: '';
+    transition: all 0.3s;
+}
+header .gnb li:hover::before {
+    height: 100%;
+}
+header .util_nav > a {
+    padding: 5px;
+    margin: 0 8px;
+    font-size: 15px;
+    /* font-weight: 500; */
+    color: rgba(255,255,255,0.85)
+}
+/* 메인비쥬얼 영역 */
+ #mainVisual {
+    height: 100vh;
+    min-height: 700px;
+    padding-top: 100px;
+ }
+ #mainVisual .titleArea {
+    margin-top: 220px;
+    text-align: center;
+ }
+#mainVisual .titleArea .mainTitle {
+    font-family: "DM Serif Text", serif;
+    font-size: 100px;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 50px;
+}
+#mainVisual .titleArea .mainText {
+    font-size: 28px;
+    line-height: 1.8;
+    color: #fff;
+}
+
+/* season */
+.seasonArea {
+    height: 960px;
+    background: url();
+}
+.babo {
+    margin-bottom: 550px;
+}
+.season .seasonTitle {
+    font-family: "DM Serif Text", serif;
+    font-size: 27px;
+    font-weight: 500;
+    color: #650f58;
+    margin-top: 60px;
+    margin-bottom: 15px;
+}
+.season .seasonText {
+    font-family: "DM Serif Text", serif;
+    font-size: 19px;
+    font-weight: 400;
+    color: #000;
+    margin-bottom: 30px;
+}
+#seasonArea figure {
+    width: 50%;
+    height: 40px;
+    padding-left: 85px;
+    margin-bottom: 30px;
+}
+
+/* 마지막영역*/
+.lastSection {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+.lastItem {
+    flex: 1 1 calc(25% - 30px);
+    /* 
+        flex: flex-grow flex-shrink flex-basis
+        - flex-grow: 부모공간이 남을 경우 비율대로 늘어난다.
+        - flex-shrink: 공간이 부족한 경우 줄어든다
+        - flex-basis: 기본너비
+    */
+    background: #f5e7e7;
+}
+
+.lastItem .lastText {
+    padding: 35px 25px;
+    font-family: "DM Serif Text", serif;
+}
+.lastItem .lastText .lastTitle {
+    font-size: 22px;
+    font-weight: 500;
+    color: #000;
+    margin-bottom: 10px;
+}
+.lstItem .lastText .lastTitle {
+    font-size: 22px;
+    font-weight: 500;
+    color: #000;
+    margin-bottom: 10px;
+}
+.lastItem .lastText .text {
+    margin-bottom: 25px;
+    color: rgba(0, 0, 0, 0.8)
+}
+#lastArea figure{
+    position: relative;
+    height: 220px;
+    overflow: hidden;
+}
+#lastArea figure::before {
+    position: absolute;
+    top: 0; left: 0 ;
+    width: 100%; height: 100%;
+    background: radial-gradient(rgba(253, 190, 253, 0.3),rgba(211, 136, 205,0.8));
+    transition: all 0.5s;
+    opacity: 1;
+    content: '';
+}
+#lastArea li:hover figure::before {
+    /* background: none; */
+    opacity: 0;
+}
+#lastArea li:hover figure img {
+    transform: scale(1.1);
+}
+footer {
+    background: rgba(0, 0, 0, 0.2);
+}
+footer .inner_box {
+    padding: 30px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+footer .f_logo {
+    font-family: "DM Serif Text", serif;
+    font-size: 34px;
+    font-weight: 600;
+    color: #fa3a3a;
+    text-transform: uppercase;
+}
+footer .copy {
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.8);
+}
